@@ -1,0 +1,9 @@
+
+{
+  "name": "TRAVEL LENS",
+  "description": "Your AI-powered travel utility. Identify landmarks, explore history, find top-rated stays, and plan your perfect itinerary from a single photo.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
